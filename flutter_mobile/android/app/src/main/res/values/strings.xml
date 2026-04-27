@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PranagAi</string>
+    <string name="widget_direct_scan_name">Direct Scan</string>
+    <string name="widget_direct_scan_title">Direct Scan</string>
+    <string name="widget_direct_scan_subtitle">Open health check instantly</string>
+    <string name="widget_direct_scan_cta">Start Scan</string>
+    <string name="widget_direct_scan_description">Quickly open cattle health scan</string>
+</resources>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<appwidget-provider xmlns:android="http://schemas.android.com/apk/res/android"
+    android:description="@string/widget_direct_scan_description"
+    android:initialLayout="@layout/direct_scan_widget"
+    android:label="@string/widget_direct_scan_name"
+    android:minWidth="180dp"
+    android:minHeight="96dp"
+    android:resizeMode="horizontal|vertical"
+    android:updatePeriodMillis="0"
+    android:widgetCategory="home_screen" />

@@ -1,0 +1,53 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Flutter dependencies and build artifacts
+**/build/
+**/.pub/
+**/.pub-cache/
+**/.dart_tool/
+**/.flutter-plugins-dependencies
+**/doc/api/
+**/ios/Flutter/.last_build_id
+
+# Android build artifacts
+**/android/app/debug/
+**/android/app/profile/
+**/android/app/release/
+
+# Logs
+*.log
+**/logs/
+
+# Environment files
+.env
+.env.local
+.env.production
+.env.staging
+dart_defines.json
+.env.local.json
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# OS generated files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Firebase
+.firebase/
+firebase-debug.log
+firestore-debug.log
+
+# Supabase
+.supabase/
+
+# Temporary files
+*.tmp
+*.temp
